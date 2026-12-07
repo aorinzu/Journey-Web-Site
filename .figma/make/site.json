@@ -1,0 +1,10 @@
+{
+  "description": "A personal journey blog for college students to share photos and stories from first year through graduation and internship.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

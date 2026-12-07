@@ -1,0 +1,476 @@
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--surface-deep);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-block: 27px;
+}
+
+.footer-inner p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-inner .text-link {
+  flex: none;
+}
+
+.post,
+.info-page {
+  padding-block: 30px 76px;
+}
+
+.post {
+  max-width: 690px;
+}
+
+.post--reflection {
+  display: grid;
+  max-width: 940px;
+  grid-template-columns: 1fr min(100%, 690px) 1fr;
+}
+
+.post--reflection > * {
+  grid-column: 2;
+}
+
+.post--reflection > .back-link {
+  justify-self: start;
+}
+
+.back-link {
+  justify-content: start;
+  color: var(--accent);
+}
+
+.post-header {
+  margin-top: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid var(--line);
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--muted);
+}
+
+.post h1,
+.info-page h1 {
+  margin-block: 11px 12px;
+  font: 800 clamp(44px, 6.3vw, 88px)/0.98 var(--serif);
+  letter-spacing: -0.065em;
+}
+
+.post-header > p,
+.info-page .info-lead {
+  max-width: 550px;
+  color: var(--muted);
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.55;
+}
+
+.post-body {
+  margin-top: 24px;
+}
+
+.post-body section {
+  margin-block: 30px;
+}
+
+.post-body h2 {
+  margin-bottom: 8px;
+  font: 700 28px/1.12 var(--serif);
+  letter-spacing: -0.04em;
+}
+
+.post-body section p,
+.about-copy > p:not(.eyebrow, .info-lead) {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.post-body .prompt {
+  font-style: italic;
+}
+
+.post-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  align-items: start;
+  gap: 16px;
+  margin: 20px auto 0;
+}
+
+.post-photo {
+  width: min(100%, 360px);
+  justify-self: center;
+  padding: 9px;
+  border: 1px solid var(--print-line);
+  border-radius: 5px;
+  background: var(--print);
+  box-shadow: 0 3px 0 var(--shadow);
+}
+
+.post-photo--landscape {
+  width: min(100%, 560px);
+}
+
+.post-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+.post-photo:not(.post-photo--landscape) img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.post-photo figcaption {
+  padding: 9px 2px 3px;
+  color: var(--print-text);
+  text-align: center;
+  font: 600 22px/1 var(--hand);
+}
+
+.writing-note {
+  display: flex;
+  align-items: start;
+  gap: 9px;
+  margin-block: 15px;
+  padding: 12px 14px;
+  border: 1px dashed var(--accent-line);
+  border-radius: 5px;
+  background: var(--surface-raised);
+  color: var(--accent);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.writing-note svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin-top: 2px;
+}
+
+.post-next {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.post--reflection > .reflection-album {
+  grid-column: 1 / -1;
+  margin-bottom: 32px;
+}
+
+.reflection-album {
+  min-width: 0;
+  padding: clamp(15px, 3vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background-color: var(--surface-deep);
+  background-image:
+    linear-gradient(90deg, #9971cf29 1px, transparent 1px),
+    linear-gradient(#9971cf29 1px, transparent 1px);
+  background-size: 22px 22px;
+  box-shadow: 0 3px 0 var(--shadow);
+}
+
+.album-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+
+.album-heading h2 {
+  margin-top: 6px;
+  font: 750 clamp(32px, 5vw, 54px)/1 var(--serif);
+  letter-spacing: -0.06em;
+}
+
+.album-heading h2 span {
+  color: var(--accent);
+}
+
+.album-count {
+  padding: 6px 9px;
+  border: 1px solid var(--accent-line);
+  border-radius: 4px;
+  background: var(--surface-raised);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.album-description {
+  margin-block: 10px 19px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.album-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.album-row {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+}
+
+.album-row:last-child {
+  width: min(100%, 560px);
+  justify-self: center;
+}
+
+.album-print {
+  min-width: 0;
+  flex-basis: 0;
+  padding: 6px;
+  border: 1px solid var(--print-line);
+  border-radius: 4px;
+  background: var(--print);
+  box-shadow: 0 2px 0 var(--shadow);
+}
+
+.album-print a {
+  position: relative;
+  display: block;
+  border-radius: 2px;
+}
+
+.album-print img {
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+  background: #d5bfe5;
+}
+
+.album-open {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 3px;
+  background: var(--print);
+  color: var(--print-text);
+  opacity: 0;
+}
+
+.album-open svg {
+  width: 16px;
+  height: 16px;
+}
+
+.album-print a:is(:hover, :focus-visible) .album-open {
+  opacity: 1;
+}
+
+.album-print figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 7px 2px 2px;
+  color: var(--print-text);
+  font: 500 10px/1.25 var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 65px);
+  margin-top: 41px;
+}
+
+.about-copy h1 {
+  font-size: clamp(43px, 6vw, 82px);
+}
+
+.about-copy h1 .about-greeting {
+  display: block;
+  margin-block: 16px 10px;
+  color: var(--muted);
+  font: 500 15px/1.35 var(--mono);
+  letter-spacing: 0.05em;
+}
+
+.about-quote {
+  max-width: 485px;
+  margin-top: 21px;
+  padding: 13px 17px 15px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-fill);
+  border-radius: 0 7px 7px 0;
+  background: linear-gradient(100deg, #43235e, var(--surface));
+}
+
+.about-quote > span {
+  color: var(--accent);
+}
+
+.about-quote p {
+  margin-top: 5px;
+  font: italic 650 clamp(19px, 2.2vw, 26px)/1.25 var(--serif);
+  letter-spacing: -0.024em;
+}
+
+.about-layout .button {
+  margin-top: 24px;
+}
+
+.about-art {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  padding: 24px 33px 19px 8px;
+}
+
+.about-art::before {
+  position: absolute;
+  z-index: -1;
+  inset: 2% 1% 1% -4%;
+  background: radial-gradient(ellipse at center, #9947db67, transparent 69%);
+  content: "";
+}
+
+.about-photo {
+  rotate: 4deg;
+}
+
+.contact-page {
+  max-width: 985px;
+}
+
+.contact-page .section-kicker {
+  margin-top: 43px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.contact-card {
+  --contact-tint: #864db52b;
+  display: grid;
+  height: 100%;
+  min-height: 211px;
+  grid-template-rows: auto 1fr auto;
+  gap: 17px;
+  padding: 19px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background:
+    radial-gradient(ellipse at 5% 0, var(--contact-tint), transparent 80%), var(--surface);
+  box-shadow: 0 3px 0 var(--shadow);
+  transition:
+    translate 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.contact-card--mail {
+  --contact-tint: #b262e63b;
+  border-color: var(--accent-line);
+}
+
+.contact-card--facebook {
+  --contact-tint: #6074ed38;
+}
+
+.contact-card--github {
+  --contact-tint: #ad4b972b;
+}
+
+.contact-card:is(:hover, :focus-within) {
+  translate: 0 -3px;
+  border-color: var(--accent);
+}
+
+.contact-card-top {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.contact-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid var(--accent-line);
+  border-radius: 8px;
+  background: var(--surface-raised);
+  color: var(--accent);
+}
+
+.contact-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.contact-arrow {
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+}
+
+.contact-card h2 {
+  font: 700 28px/1.08 var(--serif);
+  letter-spacing: -0.04em;
+}
+
+.contact-card p {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.contact-action {
+  padding-top: 11px;
+  border-top: 1px dashed var(--line);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.contact-copy {
+  min-height: 44px;
+  padding-inline: 13px;
+  border: 1px solid var(--accent-line);
+  border-radius: 8px;
+  background: var(--surface-raised);
+}
+
+.contact-copy:hover {
+  border-color: var(--accent);
+}

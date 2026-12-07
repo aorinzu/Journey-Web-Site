@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export FIGMA_MAKE_SITE_CONFIG="$PWD/.figma/make/site.json"
+cd frontend
+exec .figma/make/dev

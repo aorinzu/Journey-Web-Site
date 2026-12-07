@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+exec frontend/node_modules/.bin/oxfmt "$@"
