@@ -3,7 +3,7 @@ import EmailContactCard from "../components/EmailContactCard";
 import Icon from "../components/Icon";
 import { student } from "../data/journal";
 
-const sourceRepository = `${student.socials.github}/JourneyBlogWebsite`;
+const sourceRepository = `${student.socials.github}/Journey-Web-Site`;
 
 const socialLinks = [
   {
