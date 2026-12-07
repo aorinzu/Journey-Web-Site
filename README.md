@@ -1,6 +1,6 @@
 # The Journey Blog
 
-**Live website:** https://journeycollegeblog.netlify.app/#contact
+**Live website:** https://journeycollegeblog.netlify.app/#home
 
 I’m Michael L. Rizaldo, a Computer Science student at AISAT College Dasmariñas. This blog is a scrapbook of my college journey, from making friends in my first year to working on projects and completing my IT support internship at DLSMHSI.
 
