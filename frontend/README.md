@@ -1,62 +1,40 @@
 # The Journey Blog
 
-The Journey Blog is a responsive scrapbook of my college experiences as a Computer Science student at AISAT College Dasmariñas. It covers the people I met, the projects I worked on, and what I learned during my IT support internship at DLSMHSI.
+A custom React + TypeScript blog for a Computer Science final project. No CMS, website builder, or backend is required.
 
-**Live website:** [myjourneywebsiteblog.netlify.app](https://myjourneywebsiteblog.netlify.app/)
+## Frontend architecture
 
-## Features
+Open `The Journey Blog/frontend/` as the project folder. It contains the entire Vite app, including the package manifest, pnpm lockfile, Make configuration, public assets, and tests. The outer repository keeps only Git and Make integration files.
 
-- Eight chapters covering my four college years, three OJT experiences, and a final reflection
-- Chapter filters for College Years, OJT, and Reflection
-- A photo gallery in the Final Reflection chapter
-- An animated scuba cat on the About page that visitors can pause or play
-- A Contact page with a Copy email button and links to Facebook and the GitHub repository
-- A responsive layout for desktop and mobile
+| Folder                     | Responsibility                                           |
+| -------------------------- | -------------------------------------------------------- |
+| `frontend/src/assets/`     | Design assets bundled by Vite                            |
+| `frontend/src/components/` | Shared UI and focused page sections                      |
+| `frontend/src/data/`       | Chapter text, author details, and photo metadata         |
+| `frontend/src/pages/`      | Journey, chapter, About, and Contact views               |
+| `frontend/src/store/`      | Hash navigation and its title, scroll, and focus effects |
+| `frontend/src/styles/`     | Foundation, Journey, content, and responsive styles      |
+| `frontend/src/types/`      | Shared TypeScript types                                  |
+| `frontend/src/utils/`      | Routing, chapter queries, and display helpers            |
+| `frontend/public/`         | Journal photos and the favicon                           |
+| `frontend/tests/`          | Regression tests for routes, filters, and photos         |
 
-## Tech Stack
+From `frontend/`, run `pnpm install --frozen-lockfile`, `pnpm test`, or `pnpm build`. The build writes to `frontend/dist/`. Run `pnpm exec tsc --noEmit` from `frontend/` to check types.
 
-React, TypeScript, Vite, and Tailwind CSS. The live site is hosted on Netlify.
+## Ilagay ang sarili mong kuwento
 
-## Frontend Structure
+1. Buksan ang `frontend/src/data/journal.ts`. Sa `student`, puwedeng i-update ang name, bio, public contact email, at Facebook at GitHub handles. Lalabas ang mga ito sa About at Contact.
+2. Sa `entries`, may **8 chapters** na: isang post bawat year level, tatlong OJT posts, at isang final reflection. Palitan ang `title` at `summary` kung gusto mo. Sa bawat `section(...)`, idagdag ang mismong kuwento bilang ikatlong argument. Pwedeng gumamit ng backticks at mag-iwan ng blank line sa pagitan ng paragraphs.
+3. Nasa `frontend/public/photos/` ang sariling photos na ginagamit sa blog. Kung papalitan ang profile picture sa homepage at About page, ilagay ang bagong photo sa folder na iyon at i-update ang `heroPhoto`.
 
-The application lives in `frontend/`. The paths below are relative to that folder.
-
-| Folder | Responsibility |
-| --- | --- |
-| `src/assets/` | Design assets bundled by Vite |
-| `src/components/` | Shared UI and page components |
-| `src/data/` | Chapter content, author details, and photo metadata |
-| `src/pages/` | Journey, chapter, About, and Contact views |
-| `src/store/` | Hash navigation and page title, scroll, and focus behavior |
-| `src/styles/` | Shared, page-specific, and responsive styles |
-| `src/types/` | Shared TypeScript types |
-| `src/utils/` | Route parsing, chapter filtering, and display helpers |
-| `public/` | Journal photos and favicon |
-| `tests/` | Regression tests for routing, filters, and gallery data |
-
-## Run Locally
-
-With Node.js 22 and pnpm installed, run these commands from the repository root:
-
-```bash
-cd frontend
-pnpm install --frozen-lockfile
-pnpm dev
+```ts
+sections: [
+  section('Finding my footing', 'Which subjects introduced you to Computer Science?', `I first learned about programming in ...`),
+],
 ```
 
-## Build and Verify
+## Bago i-submit
 
-From `frontend/`, run:
-
-```bash
-pnpm test
-pnpm exec tsc --noEmit
-pnpm build
-```
-
-The production build is generated in `frontend/dist/`.
-
-## Where to Edit Blog Content
-
-- `src/data/journal.ts` — Author details, chapter text, and photo captions.
-- `public/photos/` — Profile portrait and chapter photos.
+- Kumpletuhin ang walong posts. Sa bawat year-level post, isama ang subjects, projects, challenges, at lessons learned. I-check ang About, Contact, navigation, at photos sa desktop at mobile.
+- I-push ang project sa GitHub. I-import ang GitHub repository sa **Vercel** o **Netlify** gamit ang Vite preset. Piliin ang `frontend` bilang root/base directory, `pnpm build` bilang build command, at `dist` bilang output folder.
+- I-submit ang **live Vercel/Netlify URL** at ang **GitHub repository link**, hindi ang Figma Make preview link.
